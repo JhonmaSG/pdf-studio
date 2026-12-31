@@ -1,4 +1,4 @@
-import { PDFDocument, degrees } from 'pdf-lib';
+import { PDFDocument, StandardFonts, degrees, rgb } from 'pdf-lib';
 import type { PdfAnnotation, PdfEngine } from '../types/engines';
 import type { PageRange, PageRotation } from '../types/domain';
 import { ProcessingScope } from '../services/processingScope';
@@ -61,8 +61,43 @@ export class PdfLibEngine implements PdfEngine {
   async annotate(input: Uint8Array, annotations: readonly PdfAnnotation[], scope: ProcessingScope): Promise<Uint8Array> {
     requireScope(scope);
     const document = await PDFDocument.load(input);
-    // Annotation rendering belongs to later feature tasks. Preserve this typed seam for now.
-    if (annotations.length > 0) throw new Error(`Unsupported annotation kind: ${annotations[0]?.kind ?? 'unknown'}`);
+    for (const annotation of annotations) {
+      if (annotation.kind === 'page-number') {
+        const { size, color, position, number, font } = annotation.data;
+        if (typeof size !== 'number' || size <= 0 || typeof number !== 'number' || !Number.isInteger(number)) throw new Error('Invalid page number options');
+        if (typeof color !== 'string' || !/^#[0-9a-f]{6}$/i.test(color)) throw new Error('Invalid page number color');
+        if (typeof position !== 'string' || !['top-left', 'top-center', 'top-right', 'bottom-left', 'bottom-center', 'bottom-right'].includes(position)) throw new Error('Invalid page number position');
+        const fontMap: Record<string, string> = { Helvetica: StandardFonts.Helvetica, 'Times Roman': StandardFonts.TimesRoman, Courier: StandardFonts.Courier };
+        const fontName = typeof font === 'string' ? fontMap[font] : undefined;
+        if (!fontName) throw new Error('Invalid page number font');
+        const page = document.getPage(annotation.page); const pageNumber = String(number); const embeddedFont = await document.embedFont(fontName);
+        const [red = 0, green = 0, blue = 0] = color.slice(1).match(/.{2}/g)?.map((part) => parseInt(part, 16) / 255) ?? [];
+        const { width, height } = page.getSize(); const textWidth = embeddedFont.widthOfTextAtSize(pageNumber, size); const margin = size;
+        const x = position.endsWith('left') ? margin : position.endsWith('right') ? Math.max(margin, width - textWidth - margin) : Math.max(margin, (width - textWidth) / 2);
+        const y = position.startsWith('top') ? height - size - margin : margin;
+        page.drawText(pageNumber, { x, y, size, font: embeddedFont, color: rgb(red, green, blue) });
+        continue;
+      }
+      if (annotation.kind === 'signature') {
+        const { dataUrl, x, y, width, height } = annotation.data;
+        if (!dataUrl.startsWith('data:image/png;base64,') || ![x, y, width, height].every(Number.isFinite) || width <= 0 || height <= 0) throw new Error('Invalid graphical signature options');
+        const page = document.getPage(annotation.page);
+        const image = await document.embedPng(dataUrl);
+        page.drawImage(image, { x, y, width, height });
+        continue;
+      }
+      const page = document.getPage(annotation.page);
+      const { text, size, color, opacity, rotation, position } = annotation.data;
+      const [red = 0, green = 0, blue = 0] = color.replace('#', '').match(/.{2}/g)?.map((part) => parseInt(part, 16) / 255) ?? [];
+      if (![red, green, blue].every((value) => Number.isFinite(value))) throw new Error('Invalid watermark color');
+      if (!text.trim() || size <= 0 || opacity < 0 || opacity > 1) throw new Error('Invalid watermark options');
+      const { width, height } = page.getSize();
+      const textWidth = text.length * size * 0.55;
+      const margin = size;
+      const x = position.endsWith('left') ? margin : position.endsWith('right') ? Math.max(margin, width - textWidth - margin) : Math.max(margin, (width - textWidth) / 2);
+      const y = position.startsWith('top') ? height - size - margin : position.startsWith('bottom') ? margin : Math.max(margin, (height - size) / 2);
+      page.drawText(text, { x, y, size, color: rgb(red, green, blue), opacity, rotate: degrees(rotation) });
+    }
     return document.save();
   }
 }

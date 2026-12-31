@@ -426,6 +426,91 @@
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798727332344
       }
+    ],
+    "5.1 Implementar Watermark con texto, tamaño, color, transparencia, rotación, posición y selección de páginas. _Requirements: 7.1_": [
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727423409
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727427992
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727486736
+      }
+    ],
+    "5.2 Implementar Page Numbers con posición, tamaño, color, fuente disponible, página inicial, número inicial y selección. _Requirements: 7.2_": [
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727424228
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727489404
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727535548
+      }
+    ],
+    "5.3 Implementar canvas de firma con dibujo, limpieza, vista previa, escala, posición, selección múltiple y aplicación gráfica. _Requirements: 7.3, 7.4_": [
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727424321
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727538753
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727586174
+      }
+    ],
+    "5.4 Añadir pruebas de edición, reapertura de PDF, selección de páginas, validación de opciones y texto explícito de firma no certificada. _Requirements: 7.1, 7.2, 7.3, 7.4, 11.4_": [
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727424393
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727589517
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727805856
+      }
+    ],
+    "5.5 Punto de control: ejecutar pruebas de las diez rutas y verificar que todos los botones tienen comportamiento real.": [
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727424470
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727808796
+      },
+      {
+        "executionId": "3f2c8afb-149a-45e8-94d6-ae6d1d04c436",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728013483
+      }
     ]
   }
 }

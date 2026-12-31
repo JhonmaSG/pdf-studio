@@ -1,7 +1,11 @@
 export type { ToolId } from '../types';
 export { MergePdf, mergePdfFiles } from './merge';
 export { RotatePdf } from './RotatePdf';
+export { WatermarkPdf } from './WatermarkPdf';
+export { PageNumbersPdf } from './PageNumbersPdf';
+export { SignPdf } from './SignPdf';
 export { splitPdf } from './split';
+export { SplitPdf } from './SplitPdf';
 export type { SplitOptions, SplitResult } from './split';
 export { JpgToPdf } from './JpgToPdfView';
 export { jpgToPdf } from './jpgToPdf';

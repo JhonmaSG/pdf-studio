@@ -10,11 +10,44 @@ export interface PdfEngine {
   annotate(input: Uint8Array, annotations: readonly PdfAnnotation[], scope: ProcessingScope): Promise<Uint8Array>;
 }
 
-export interface PdfAnnotation {
+export interface WatermarkAnnotation {
   readonly page: number;
-  readonly kind: 'watermark' | 'page-number' | 'signature';
-  readonly data: Readonly<Record<string, string | number | boolean>>;
+  readonly kind: 'watermark';
+  readonly data: {
+    readonly text: string;
+    readonly size: number;
+    readonly color: string;
+    readonly opacity: number;
+    readonly rotation: number;
+    readonly position: 'top-left' | 'top-center' | 'top-right' | 'center' | 'bottom-left' | 'bottom-center' | 'bottom-right';
+  };
 }
+
+export interface PageNumberAnnotation {
+  readonly page: number;
+  readonly kind: 'page-number';
+  readonly data: {
+    readonly size: number;
+    readonly color: string;
+    readonly position: 'top-left' | 'top-center' | 'top-right' | 'bottom-left' | 'bottom-center' | 'bottom-right';
+    readonly number: number;
+    readonly font: 'Helvetica' | 'Times Roman' | 'Courier';
+  };
+}
+
+export interface SignatureAnnotation {
+  readonly page: number;
+  readonly kind: 'signature';
+  readonly data: {
+    readonly dataUrl: string;
+    readonly x: number;
+    readonly y: number;
+    readonly width: number;
+    readonly height: number;
+  };
+}
+
+export type PdfAnnotation = WatermarkAnnotation | PageNumberAnnotation | SignatureAnnotation;
 
 export interface PdfDocumentHandle {
   readonly pageCount: number;

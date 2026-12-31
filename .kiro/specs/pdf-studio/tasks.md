@@ -43,11 +43,11 @@ Plan de implementación del MVP PDF Studio en seis sprints. Las tareas son de im
 
 ### 5. Herramientas de edición visual
 
-- [ ] 5.1 Implementar Watermark con texto, tamaño, color, transparencia, rotación, posición y selección de páginas. _Requirements: 7.1_
-- [ ] 5.2 Implementar Page Numbers con posición, tamaño, color, fuente disponible, página inicial, número inicial y selección. _Requirements: 7.2_
-- [ ] 5.3 Implementar canvas de firma con dibujo, limpieza, vista previa, escala, posición, selección múltiple y aplicación gráfica. _Requirements: 7.3, 7.4_
-- [ ] 5.4 Añadir pruebas de edición, reapertura de PDF, selección de páginas, validación de opciones y texto explícito de firma no certificada. _Requirements: 7.1, 7.2, 7.3, 7.4, 11.4_
-- [ ] 5.5 Punto de control: ejecutar pruebas de las diez rutas y verificar que todos los botones tienen comportamiento real.
+- [x] 5.1 Implementar Watermark con texto, tamaño, color, transparencia, rotación, posición y selección de páginas. _Requirements: 7.1_
+- [x] 5.2 Implementar Page Numbers con posición, tamaño, color, fuente disponible, página inicial, número inicial y selección. _Requirements: 7.2_
+- [x] 5.3 Implementar canvas de firma con dibujo, limpieza, vista previa, escala, posición, selección múltiple y aplicación gráfica. _Requirements: 7.3, 7.4_
+- [x] 5.4 Añadir pruebas de edición, reapertura de PDF, selección de páginas, validación de opciones y texto explícito de firma no certificada. _Requirements: 7.1, 7.2, 7.3, 7.4, 11.4_
+- [x] 5.5 Punto de control: ejecutar pruebas de las diez rutas y verificar que todos los botones tienen comportamiento real.
 
 ### 6. Calidad, PWA y publicación
 

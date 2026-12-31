@@ -358,6 +358,74 @@
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798726646339
       }
+    ],
+    "4.1 Implementar adaptadores Canvas y JPG to PDF con orden, orientación, márgenes, ajuste de página y calidad. _Requirements: 6.1_": [
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726718578
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726722616
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726816848
+      }
+    ],
+    "4.2 Implementar PDF to JPG con selección de páginas, resolución configurable, renderizado acotado y ZIP local. _Requirements: 6.2, 6.3, 8.2_": [
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726718831
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726819874
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726900642
+      }
+    ],
+    "4.3 Añadir pruebas de imágenes orientadas, páginas en blanco, multipágina, resultados JPG/PDF reabribles y liberación de canvases/URLs. _Requirements: 6.1, 6.2, 6.3, 11.4_": [
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726719133
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726903905
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727262843
+      }
+    ],
+    "4.4 Punto de control: probar documentos grandes dentro de límites y confirmar comportamiento seguro al superar memoria o píxeles permitidos.": [
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798726719351
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727266701
+      },
+      {
+        "executionId": "69f30ff3-a039-4cb7-b83d-08cd123d7897",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798727332344
+      }
     ]
   }
 }

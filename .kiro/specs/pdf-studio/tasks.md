@@ -36,10 +36,10 @@ Plan de implementación del MVP PDF Studio en seis sprints. Las tareas son de im
 
 ### 4. Conversión de imágenes
 
-- [ ] 4.1 Implementar adaptadores Canvas y JPG to PDF con orden, orientación, márgenes, ajuste de página y calidad. _Requirements: 6.1_
-- [ ] 4.2 Implementar PDF to JPG con selección de páginas, resolución configurable, renderizado acotado y ZIP local. _Requirements: 6.2, 6.3, 8.2_
-- [ ] 4.3 Añadir pruebas de imágenes orientadas, páginas en blanco, multipágina, resultados JPG/PDF reabribles y liberación de canvases/URLs. _Requirements: 6.1, 6.2, 6.3, 11.4_
-- [ ] 4.4 Punto de control: probar documentos grandes dentro de límites y confirmar comportamiento seguro al superar memoria o píxeles permitidos.
+- [x] 4.1 Implementar adaptadores Canvas y JPG to PDF con orden, orientación, márgenes, ajuste de página y calidad. _Requirements: 6.1_
+- [x] 4.2 Implementar PDF to JPG con selección de páginas, resolución configurable, renderizado acotado y ZIP local. _Requirements: 6.2, 6.3, 8.2_
+- [x] 4.3 Añadir pruebas de imágenes orientadas, páginas en blanco, multipágina, resultados JPG/PDF reabribles y liberación de canvases/URLs. _Requirements: 6.1, 6.2, 6.3, 11.4_
+- [x] 4.4 Punto de control: probar documentos grandes dentro de límites y confirmar comportamiento seguro al superar memoria o píxeles permitidos.
 
 ### 5. Herramientas de edición visual
 

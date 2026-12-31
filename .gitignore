@@ -3,12 +3,30 @@ node_modules/
 
 # Production builds
 dist/
+dist-*/
 
 # Test and coverage output
 coverage/
 test-results/
 playwright-report/
 blob-report/
+playwright/.cache/
+
+# Build and tool caches
+.vite/
+.cache/
+.eslintcache
+.stylelintcache
+.turbo/
+.parcel-cache/
+*.tsbuildinfo
+
+# Package-manager caches and temporary metadata
+.npm/
+.npm-cache/
+.pnpm-store/
+.yarn/cache/
+.yarn/install-state.gz
 
 # Local environment files
 .env

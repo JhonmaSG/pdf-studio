@@ -51,13 +51,13 @@ Plan de implementación del MVP PDF Studio en seis sprints. Las tareas son de im
 
 ### 6. Calidad, PWA y publicación
 
-- [ ] 6.1 Añadir Web Workers para operaciones compatibles, cancelación, progreso, límites y manejo de fallos sin bloquear la interfaz. _Requirements: 3.3, 9.2, 9.3_
-- [ ] 6.2 Configurar manifest, iconos propios, precache explícito de recursos estáticos y exclusión comprobable de archivos de usuario del Service Worker. _Requirements: 1.4, 10.2, 10.3_
-- [ ] 6.3 Crear GitHub Actions para typecheck, pruebas, build, inventario/licencias y publicación de `dist` en GitHub Pages. _Requirements: 10.1, 10.4, 11.2, 11.3_
-- [ ] 6.4 Crear pruebas Playwright para las diez herramientas, descargas, errores, reset, instalación/offline y builds en subruta y dominio raíz. _Requirements: 2.4, 5.1, 8.1, 10.3, 10.4, 11.4_
-- [ ] 6.5 Ejecutar pruebas finales en Chrome, Edge y Firefox, corregir errores de TypeScript y documentar límites, privacidad, instalación, desarrollo y despliegue en README.md. _Requirements: 2.4, 9.1, 9.3, 11.3, 11.4_
-- [ ] 6.6 Actualizar LICENSES.md con versiones exactas, repositorios, licencias directas y transitorias revisadas, y registrar decisiones y riesgos finales. _Requirements: 11.2, 11.3_
-- [ ] 6.7 Punto de control final: confirmar build limpio, suite principal aprobada, PWA offline, publicación de Pages y ausencia de llamadas externas de procesamiento.
+- [x] 6.1 Añadir Web Workers para operaciones compatibles, cancelación, progreso, límites y manejo de fallos sin bloquear la interfaz. _Requirements: 3.3, 9.2, 9.3_
+- [x] 6.2 Configurar manifest, iconos propios, precache explícito de recursos estáticos y exclusión comprobable de archivos de usuario del Service Worker. _Requirements: 1.4, 10.2, 10.3_
+- [x] 6.3 Crear GitHub Actions para typecheck, pruebas, build, inventario/licencias y publicación de `dist` en GitHub Pages. _Requirements: 10.1, 10.4, 11.2, 11.3_
+- [x] 6.4 Crear pruebas Playwright para las diez herramientas, descargas, errores, reset, instalación/offline y builds en subruta y dominio raíz. _Requirements: 2.4, 5.1, 8.1, 10.3, 10.4, 11.4_
+- [x] 6.5 Ejecutar pruebas finales en Chrome, Edge y Firefox, corregir errores de TypeScript y documentar límites, privacidad, instalación, desarrollo y despliegue en README.md. _Requirements: 2.4, 9.1, 9.3, 11.3, 11.4_
+- [x] 6.6 Actualizar LICENSES.md con versiones exactas, repositorios, licencias directas y transitorias revisadas, y registrar decisiones y riesgos finales. _Requirements: 11.2, 11.3_
+- [x] 6.7 Punto de control final: confirmar build limpio, suite principal aprobada, PWA offline, publicación de Pages y ausencia de llamadas externas de procesamiento.
 
 ## Notes
 

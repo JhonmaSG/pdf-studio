@@ -511,6 +511,135 @@
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798728013483
       }
+    ],
+    "6.1 Añadir Web Workers para operaciones compatibles, cancelación, progreso, límites y manejo de fallos sin bloquear la interfaz. _Requirements: 3.3, 9.2, 9.3_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728130917
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728136486
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728342713
+      }
+    ],
+    "6.2 Configurar manifest, iconos propios, precache explícito de recursos estáticos y exclusión comprobable de archivos de usuario del Service Worker. _Requirements: 1.4, 10.2, 10.3_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728131210
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728137684
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728343011
+      }
+    ],
+    "6.3 Crear GitHub Actions para typecheck, pruebas, build, inventario/licencias y publicación de `dist` en GitHub Pages. _Requirements: 10.1, 10.4, 11.2, 11.3_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728131511
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728138802
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728435855
+      }
+    ],
+    "6.4 Crear pruebas Playwright para las diez herramientas, descargas, errores, reset, instalación/offline y builds en subruta y dominio raíz. _Requirements: 2.4, 5.1, 8.1, 10.3, 10.4, 11.4_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728132036
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728140146
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728343556
+      }
+    ],
+    "6.5 Ejecutar pruebas finales en Chrome, Edge y Firefox, corregir errores de TypeScript y documentar límites, privacidad, instalación, desarrollo y despliegue en README.md. _Requirements: 2.4, 9.1, 9.3, 11.3, 11.4_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728132188
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728439324
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728731700
+      }
+    ],
+    "6.6 Actualizar LICENSES.md con versiones exactas, repositorios, licencias directas y transitorias revisadas, y registrar decisiones y riesgos finales. _Requirements: 11.2, 11.3_": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728132477
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728440501
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728732016
+      }
+    ],
+    "6.7 Punto de control final: confirmar build limpio, suite principal aprobada, PWA offline, publicación de Pages y ausencia de llamadas externas de procesamiento.": [
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728132699
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798728735332
+      },
+      {
+        "executionId": "2cbb5b9c-340b-4bd1-9cc0-2dd76ccce350",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798729227877
+      },
+      {
+        "executionId": "870d7937-e51a-44df-8dba-5182f6157dd2",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798729370444
+      },
+      {
+        "executionId": "870d7937-e51a-44df-8dba-5182f6157dd2",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798729388457
+      }
     ]
   }
 }

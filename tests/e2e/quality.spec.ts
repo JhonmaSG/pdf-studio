@@ -60,6 +60,9 @@ test('application never requests external processing services and keeps worker r
 });
 
 test('root and project-subpath production builds complete', async ({}, testInfo) => {
+  // Build validation is intentionally serialized in the Chromium project. Vite
+  // uses a project-wide lock, so parallel browser builds are not independent.
+  test.skip(testInfo.project.name !== 'chromium', 'Builds run once in the Chromium project to avoid Vite lock contention.');
   const cwd = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
   const projectSuffix = testInfo.project.name.replace(/[^a-z0-9-]/gi, '-');
   for (const basePath of ['/', '/pdf-studio/']) {

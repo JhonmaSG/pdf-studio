@@ -1,8 +1,7 @@
-import { PDFDocument, StandardFonts, degrees, rgb } from 'pdf-lib';
+import { loadPdfLib } from './pdfLib';
 import type { PdfAnnotation, PdfEngine } from '../types/engines';
 import type { PageRange, PageRotation } from '../types/domain';
 import { ProcessingScope } from '../services/processingScope';
-
 function requireScope(scope: ProcessingScope): void {
   if (scope.isDisposed) throw new Error('ProcessingScope has already been cleaned up');
 }
@@ -11,11 +10,13 @@ function requireScope(scope: ProcessingScope): void {
 export class PdfLibEngine implements PdfEngine {
   async getPageCount(input: Uint8Array, scope: ProcessingScope): Promise<number> {
     requireScope(scope);
+    const { PDFDocument } = await loadPdfLib();
     return (await PDFDocument.load(input)).getPageCount();
   }
 
   async merge(inputs: readonly Uint8Array[], scope: ProcessingScope): Promise<Uint8Array> {
     requireScope(scope);
+    const { PDFDocument } = await loadPdfLib();
     const output = await PDFDocument.create();
     for (const input of inputs) {
       const source = await PDFDocument.load(input, { ignoreEncryption: false });
@@ -27,10 +28,11 @@ export class PdfLibEngine implements PdfEngine {
 
   async extract(input: Uint8Array, ranges: readonly PageRange[], scope: ProcessingScope): Promise<readonly Uint8Array[]> {
     requireScope(scope);
+    const { PDFDocument } = await loadPdfLib();
     const source = await PDFDocument.load(input);
     const results: Uint8Array[] = [];
     for (const range of ranges) {
-      const output = await PDFDocument.create();
+    const output = await PDFDocument.create();
       const indexes = Array.from({ length: range.end - range.start + 1 }, (_, offset) => range.start + offset);
       const pages = await output.copyPages(source, indexes);
       pages.forEach((page) => output.addPage(page));
@@ -41,6 +43,7 @@ export class PdfLibEngine implements PdfEngine {
 
   async reorder(input: Uint8Array, pages: readonly number[], scope: ProcessingScope): Promise<Uint8Array> {
     requireScope(scope);
+    const { PDFDocument } = await loadPdfLib();
     const source = await PDFDocument.load(input);
     const output = await PDFDocument.create();
     const copied = await output.copyPages(source, [...pages]);
@@ -50,6 +53,7 @@ export class PdfLibEngine implements PdfEngine {
 
   async rotate(input: Uint8Array, rotations: readonly PageRotation[], scope: ProcessingScope): Promise<Uint8Array> {
     requireScope(scope);
+    const { PDFDocument, StandardFonts, degrees, rgb } = await loadPdfLib();
     const document = await PDFDocument.load(input);
     for (const rotation of rotations) {
       const page = document.getPage(rotation.page);
@@ -60,6 +64,7 @@ export class PdfLibEngine implements PdfEngine {
 
   async annotate(input: Uint8Array, annotations: readonly PdfAnnotation[], scope: ProcessingScope): Promise<Uint8Array> {
     requireScope(scope);
+    const { PDFDocument, StandardFonts, degrees, rgb } = await loadPdfLib();
     const document = await PDFDocument.load(input);
     for (const annotation of annotations) {
       if (annotation.kind === 'page-number') {

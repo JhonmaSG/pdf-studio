@@ -1,4 +1,4 @@
-import { PDFDocument } from 'pdf-lib';
+import { loadPdfLib } from '../engines/pdfLib';
 import type { DownloadEntry, OperationResult, PageRange, ResourceLimits } from '../types';
 import { validatePdf } from '../services/fileValidation';
 import { ProcessingScope } from '../services/processingScope';
@@ -32,6 +32,7 @@ function validateRanges(ranges: readonly PageRange[], pageCount: number): void {
 export async function splitPdf(file: File, options: SplitOptions = {}, limits: ResourceLimits = defaultLimits): Promise<SplitResult> {
   const validated = await validatePdf(file, limits);
   const input = new Uint8Array(await file.arrayBuffer());
+  const { PDFDocument } = await loadPdfLib();
   const source = await PDFDocument.load(input);
   const pageCount = source.getPageCount();
   if (pageCount > limits.maxPages) throw new Error('El PDF supera el límite de páginas.');

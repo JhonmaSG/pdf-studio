@@ -1,4 +1,4 @@
-import { PDFDocument } from 'pdf-lib';
+import { loadPdfLib } from '../engines/pdfLib';
 import type { OperationResult, ResourceLimits } from '../types';
 import { validateImage } from '../services/fileValidation';
 import { ProcessingScope } from '../services/processingScope';
@@ -13,7 +13,10 @@ const bounded = (value: number, min: number, max: number) => Math.min(max, Math.
 export async function jpgToPdf(files: readonly File[], options: JpgToPdfOptions = {}, resourceLimits: ResourceLimits = limits): Promise<OperationResult> {
   if (!files.length) throw new Error('Selecciona al menos una imagen JPG.');
   const validated = await Promise.all(files.map((file) => validateImage(file, resourceLimits)));
+  const first = validated[0];
+  if (!first) throw new Error('No se pudo leer una imagen JPG.');
   const margin = bounded(options.margin ?? 24, 0, 200), quality = bounded(options.quality ?? .92, .1, 1), fit = options.fit ?? 'contain';
+  const { PDFDocument } = await loadPdfLib();
   const document = await PDFDocument.create(), scope = new ProcessingScope();
   try { for (let index = 0; index < validated.length; index += 1) { const current = validated[index]; if (!current) throw new Error('No se pudo leer una imagen JPG.'); const decoded = await decodeJpeg(current.file, scope); try {
     const landscape = options.orientation === 'landscape' || (options.orientation !== 'portrait' && decoded.width > decoded.height), pageWidth = landscape ? A4.height : A4.width, pageHeight = landscape ? A4.width : A4.height;
@@ -22,7 +25,7 @@ export async function jpgToPdf(files: readonly File[], options: JpgToPdfOptions 
     const canvas = createCanvas(Math.ceil(width), Math.ceil(height), scope), context = canvas.getContext('2d'); if (!context) throw new Error('No se pudo crear el contexto Canvas.'); context.fillStyle = '#fff'; context.fillRect(0, 0, canvas.width, canvas.height); decoded.draw(context);
     const encoded = await canvasToJpeg(canvas, quality), embedded = await document.embedJpg(new Uint8Array(await encoded.arrayBuffer())), page = document.addPage([pageWidth, pageHeight]); page.drawImage(embedded, { x: margin + (cw - width) / 2, y: margin + (ch - height) / 2, width, height });
   } finally { decoded.close(); } }
-    const bytes = await document.save(), stem = (options.filename ?? validated[0]?.file.name ?? 'documento').replace(/\.jpe?g$/i, '') || 'documento';
+    const bytes = await document.save(), stem = (options.filename ?? first.file.name).replace(/\.jpe?g$/i, '') || 'documento';
     return { kind: 'pdf', blob: new Blob([bytes.buffer as ArrayBuffer], { type: 'application/pdf' }), filename: normalizeDownloadFilename(`${stem}.pdf`), mimeType: 'application/pdf' };
   } finally { await scope.cleanup(); }
 }

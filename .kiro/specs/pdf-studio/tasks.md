@@ -16,11 +16,11 @@ Plan de implementación del MVP PDF Studio en seis sprints. Las tareas son de im
 
 ### 2. Interfaz compartida
 
-- [ ] 2.1 Implementar AppShell, Navbar, Footer, tema claro/oscuro, diseño responsive, identidad visual original y accesibilidad base. _Requirements: 2.1, 2.2_
-- [ ] 2.2 Implementar catálogo, tarjetas, búsqueda, categorías, rutas HashRouter y página principal sin botones que simulen procesamiento. _Requirements: 2.2, 2.3, 3.3_
-- [ ] 2.3 Implementar FileDropzone, FileList, estados de carga/error/éxito, notificaciones y controles de teclado. _Requirements: 2.1, 3.1, 3.3_
-- [ ] 2.4 Implementar ResultDownload, ResetWorkflow y contratos de descarga local para uno o varios resultados. _Requirements: 8.1, 8.2, 8.3_
-- [ ] 2.5 Punto de control: ejecutar pruebas de componentes y validar responsive, navegación y accesibilidad en Chrome, Edge y Firefox.
+- [x] 2.1 Implementar AppShell, Navbar, Footer, tema claro/oscuro, diseño responsive, identidad visual original y accesibilidad base. _Requirements: 2.1, 2.2_
+- [x] 2.2 Implementar catálogo, tarjetas, búsqueda, categorías, rutas HashRouter y página principal sin botones que simulen procesamiento. _Requirements: 2.2, 2.3, 3.3_
+- [x] 2.3 Implementar FileDropzone, FileList, estados de carga/error/éxito, notificaciones y controles de teclado. _Requirements: 2.1, 3.1, 3.3_
+- [x] 2.4 Implementar ResultDownload, ResetWorkflow y contratos de descarga local para uno o varios resultados. _Requirements: 8.1, 8.2, 8.3_
+- [x] 2.5 Punto de control: ejecutar pruebas de componentes y validar responsive, navegación y accesibilidad en Chrome, Edge y Firefox.
 
 ### 3. Motor PDF y herramientas estructurales
 

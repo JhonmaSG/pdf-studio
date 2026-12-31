@@ -80,6 +80,86 @@
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798724692383
       }
+    ],
+    "2.1 Implementar AppShell, Navbar, Footer, tema claro/oscuro, diseño responsive, identidad visual original y accesibilidad base. _Requirements: 2.1, 2.2_": [
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725098061
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725101823
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725361441
+      }
+    ],
+    "2.2 Implementar catálogo, tarjetas, búsqueda, categorías, rutas HashRouter y página principal sin botones que simulen procesamiento. _Requirements: 2.2, 2.3, 3.3_": [
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725098305
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725365745
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725406936
+      }
+    ],
+    "2.3 Implementar FileDropzone, FileList, estados de carga/error/éxito, notificaciones y controles de teclado. _Requirements: 2.1, 3.1, 3.3_": [
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725098575
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725102753
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725361760
+      }
+    ],
+    "2.4 Implementar ResultDownload, ResetWorkflow y contratos de descarga local para uno o varios resultados. _Requirements: 8.1, 8.2, 8.3_": [
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725098797
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725103788
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725361988
+      }
+    ],
+    "2.5 Punto de control: ejecutar pruebas de componentes y validar responsive, navegación y accesibilidad en Chrome, Edge y Firefox.": [
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725409728
+      },
+      {
+        "executionId": "9fd20866-cbe9-415e-9f8d-81be38a3f249",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798725572208
+      }
     ]
   }
 }

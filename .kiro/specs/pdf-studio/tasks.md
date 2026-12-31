@@ -24,15 +24,15 @@ Plan de implementación del MVP PDF Studio en seis sprints. Las tareas son de im
 
 ### 3. Motor PDF y herramientas estructurales
 
-- [ ] 3.1 Integrar pdf-lib y PDF.js con imports locales, configuración de workers, carga diferida y adaptadores tipados. _Requirements: 4.1, 5.1, 9.2, 10.3_
-- [ ] 3.2 Implementar PdfViewer reutilizable con páginas, miniaturas, navegación, zoom, errores y renderizado progresivo. _Requirements: 5.1, 5.2, 5.3_
-- [ ] 3.3 Implementar Merge PDF con ordenación, eliminación de entradas, validación, procesamiento y descarga. _Requirements: 4.1, 3.1, 8.1_
-- [ ] 3.4 Implementar Split PDF con páginas individuales, rangos, resultados múltiples y ZIP local. _Requirements: 4.2, 8.2_
-- [ ] 3.5 Implementar la selección/reordenación compartida y Organize PDF. _Requirements: 4.3, 5.3_
-- [ ] 3.6 Implementar Rotate PDF con rotación por página, selección múltiple y documento completo sin rasterización. _Requirements: 4.4, 5.3_
-- [ ] 3.7 Implementar Delete PDF Pages reutilizando selección de páginas y preservando el original. _Requirements: 4.3, 5.3_
-- [ ] 3.8 Añadir pruebas unitarias, de componentes e integración con PDFs reales para las cinco herramientas estructurales y verificar reapertura de resultados. _Requirements: 4.1, 4.2, 4.3, 4.4, 5.2, 11.4_
-- [ ] 3.9 Punto de control: ejecutar suite completa del motor, revisar memoria y confirmar que no se realizan solicitudes de procesamiento externas.
+- [x] 3.1 Integrar pdf-lib y PDF.js con imports locales, configuración de workers, carga diferida y adaptadores tipados. _Requirements: 4.1, 5.1, 9.2, 10.3_
+- [x] 3.2 Implementar PdfViewer reutilizable con páginas, miniaturas, navegación, zoom, errores y renderizado progresivo. _Requirements: 5.1, 5.2, 5.3_
+- [x] 3.3 Implementar Merge PDF con ordenación, eliminación de entradas, validación, procesamiento y descarga. _Requirements: 4.1, 3.1, 8.1_
+- [x] 3.4 Implementar Split PDF con páginas individuales, rangos, resultados múltiples y ZIP local. _Requirements: 4.2, 8.2_
+- [x] 3.5 Implementar la selección/reordenación compartida y Organize PDF. _Requirements: 4.3, 5.3_
+- [x] 3.6 Implementar Rotate PDF con rotación por página, selección múltiple y documento completo sin rasterización. _Requirements: 4.4, 5.3_
+- [x] 3.7 Implementar Delete PDF Pages reutilizando selección de páginas y preservando el original. _Requirements: 4.3, 5.3_
+- [x] 3.8 Añadir pruebas unitarias, de componentes e integración con PDFs reales para las cinco herramientas estructurales y verificar reapertura de resultados. _Requirements: 4.1, 4.2, 4.3, 4.4, 5.2, 11.4_
+- [x] 3.9 Punto de control: ejecutar suite completa del motor, revisar memoria y confirmar que no se realizan solicitudes de procesamiento externas.
 
 ### 4. Conversión de imágenes
 

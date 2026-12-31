@@ -1,12 +1,13 @@
 import type { DownloadEntry, OperationResult, PageRange, PageRotation, ResourceLimits, ValidatedImageFile, ValidatedPdfFile } from './domain';
 
 export interface ProcessingScope {
-  readonly signal: AbortSignal;
-  track<T extends object>(resource: T): T;
+  readonly isDisposed: boolean;
+  trackReference<T extends object>(reference: T): T;
   trackObjectUrl(url: string): string;
-  trackCanvas(canvas: HTMLCanvasElement | OffscreenCanvas): void;
-  trackCleanup(cleanup: () => void | Promise<void>): void;
-  cleanup(): Promise<void>;
+  trackCanvas<T extends HTMLCanvasElement>(canvas: T): T;
+  trackWorker<T extends Worker>(worker: T): T;
+  onCleanup(cleanup: () => void | Promise<void>): void;
+  cleanup(): Promise<unknown>;
 }
 
 export interface FileValidationService {

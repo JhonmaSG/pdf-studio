@@ -1,3 +1,4 @@
+import JSZip from 'jszip';
 import type { DownloadEntry, DownloadService, OperationResult, ProcessingScope } from '../types';
 
 /** Keeps filenames safe and predictable for browser downloads. */
@@ -22,8 +23,12 @@ export class LocalDownloadService implements DownloadService {
     triggerDownload(blob, filename, mimeType);
   }
 
-  async zip(_files: readonly DownloadEntry[], _filename: string, _scope: ProcessingScope): Promise<OperationResult> {
-    throw new Error('ZIP generation is not available until the local ZIP engine is integrated.');
+  async zip(files: readonly DownloadEntry[], filename: string, scope: ProcessingScope): Promise<OperationResult> {
+    if (scope.isDisposed) throw new Error('ProcessingScope has already been cleaned up');
+    const archive = new JSZip();
+    for (const file of files) archive.file(normalizeDownloadFilename(file.filename), file.blob);
+    const blob = await archive.generateAsync({ type: 'blob', mimeType: 'application/zip' });
+    return { kind: 'zip', blob, filename: normalizeDownloadFilename(filename, 'pdf-studio-results.zip'), mimeType: 'application/zip', entries: files };
   }
 }
 

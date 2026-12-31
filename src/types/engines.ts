@@ -2,6 +2,7 @@ import type { PageRange, PageRotation } from './domain';
 import type { ProcessingScope } from './services';
 
 export interface PdfEngine {
+  getPageCount(input: Uint8Array, scope: ProcessingScope): Promise<number>;
   merge(inputs: readonly Uint8Array[], scope: ProcessingScope): Promise<Uint8Array>;
   extract(input: Uint8Array, ranges: readonly PageRange[], scope: ProcessingScope): Promise<readonly Uint8Array[]>;
   reorder(input: Uint8Array, pages: readonly number[], scope: ProcessingScope): Promise<Uint8Array>;

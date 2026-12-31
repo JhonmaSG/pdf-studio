@@ -12,3 +12,8 @@ export type { ResultDownloadProps } from './ResultDownload';
 export { ResetWorkflow } from './ResetWorkflow';
 export type { ResetWorkflowProps } from './ResetWorkflow';
 export { ToolCatalog, ToolCard, ToolPlaceholder } from './ToolCatalog';
+export { PdfViewer } from './PdfViewer';
+export { DeletePdfPages } from './DeletePdfPages';
+export type { PdfViewerProps } from './PdfViewer';
+export { OrganizePdf } from './OrganizePdf';
+export type { OrganizePdfProps } from './OrganizePdf';

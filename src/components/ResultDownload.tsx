@@ -27,7 +27,11 @@ export function ResultDownload({ result, entries, onDownload, className }: Resul
       <ul>
         {downloads.map((entry, index) => (
           <li key={`${entry.filename}-${index}`}>
-            <button type="button" onClick={() => download(entry)}>
+            <button
+              type="button"
+              onClick={() => download(entry)}
+              className="rounded-md bg-green-600 px-4 py-2 font-medium text-white shadow-sm transition-colors hover:bg-green-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-green-600"
+            >
               Descargar {entry.filename}
             </button>
           </li>

@@ -616,16 +616,6 @@
     ],
     "6.7 Punto de control final: confirmar build limpio, suite principal aprobada, PWA offline, publicación de Pages y ausencia de llamadas externas de procesamiento.": [
       {
-        "executionId": "870d7937-e51a-44df-8dba-5182f6157dd2",
-        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
-        "timestamp": 1798729370444
-      },
-      {
-        "executionId": "870d7937-e51a-44df-8dba-5182f6157dd2",
-        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
-        "timestamp": 1798729388457
-      },
-      {
         "executionId": "0c0ed065-6168-4950-9ed8-b038c5ed3ecf",
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798729502018
@@ -664,6 +654,16 @@
         "executionId": "9c20da80-2557-4fae-aa00-f186450c10ac",
         "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
         "timestamp": 1798732265892
+      },
+      {
+        "executionId": "18689a0d-052a-42c9-8c75-4083d4b15fff",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798733207068
+      },
+      {
+        "executionId": "18689a0d-052a-42c9-8c75-4083d4b15fff",
+        "chatSessionId": "sess_573bb4a1-6ab8-48ac-807f-0b95f6259448",
+        "timestamp": 1798733226741
       }
     ]
   }
